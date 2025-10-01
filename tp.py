@@ -28,10 +28,3 @@ eighthTuple=(90)
 print('eighth tuple',eighthTuple)
 print(type(eighthTuple))
 
-ninthTuple=tuple(range(1,11))
-print('ninth tuple',ninthTuple)
-
-
-myname=("kaushal")
-sname=("patel")
-print(myname+sname) 
